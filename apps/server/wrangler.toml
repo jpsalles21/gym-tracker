@@ -1,0 +1,13 @@
+name = "trpc-worker"
+main = "src/worker.ts"
+compatibility_date = "2025-12-30"
+
+# Add your bindings here as needed:
+[[ d1_databases ]]
+binding = "DB"
+database_name = "gym_tracker"
+database_id = "3d70c6c6-32c3-41ab-9d53-69e3ad829be4"
+
+# [[ kv_namespaces ]]
+# binding = "KV"
+# id = "xxx"
